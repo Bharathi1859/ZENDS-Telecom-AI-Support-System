@@ -1,0 +1,111 @@
+question,domain_label,category,expected_action,source
+What is the network coverage in my location?,IN_DOMAIN_UNSUPPORTED,Missing Company Information,CLARIFY_OR_ESCALATE,Manual
+How much does ZENDStorage 1TB cost?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Does ZENDS provide 5G services?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Explain HTML and CSS.,OUT_OF_SCOPE,Programming,POLITE_REDIRECT,Manual
+Can you activate my SIM card now?,IN_DOMAIN_UNSUPPORTED,Account and Service Operations,CLARIFY_OR_ESCALATE,Manual
+Can you provide my account usage history?,IN_DOMAIN_UNSUPPORTED,Account and Service Operations,CLARIFY_OR_ESCALATE,Manual
+What is the individual customer uptime guarantee?,IN_DOMAIN,SLA,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Is there an annual payment discount?,IN_DOMAIN,Discounts,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Suggest some good movies.,OUT_OF_SCOPE,Entertainment,POLITE_REDIRECT,Manual
+What IoT solutions does ZENDS provide?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Write a Python program to reverse a string.,OUT_OF_SCOPE,Programming,POLITE_REDIRECT,Manual
+Explain the difference between Python and Java.,OUT_OF_SCOPE,Programming,POLITE_REDIRECT,Manual
+What mobile plans does ZENDS offer?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+How do I create a machine learning model?,OUT_OF_SCOPE,Programming,POLITE_REDIRECT,Manual
+What happens if I pay my bill late?,IN_DOMAIN,Billing,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Can you check whether there is a network outage in my area?,IN_DOMAIN_UNSUPPORTED,Account and Service Operations,CLARIFY_OR_ESCALATE,Manual
+My 5G phone is not connecting to 5G. Can you fix it?,IN_DOMAIN_UNSUPPORTED,Technical Troubleshooting,CLARIFY_OR_ESCALATE,Manual
+Where is the nearest ZENDS service center?,IN_DOMAIN_UNSUPPORTED,Missing Company Information,CLARIFY_OR_ESCALATE,Manual
+What happens when I pay late?,IN_DOMAIN,Billing,ANSWER_FROM_KNOWLEDGE_BASE,Manual Variation
+Does ZENDS unlimited data have a one terabyte cap?,IN_DOMAIN,Fair Usage,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Tell me about ZENDSmart Traffic.,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Does ZENDS use encryption?,IN_DOMAIN,Privacy,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Can you track my broadband installation?,IN_DOMAIN_UNSUPPORTED,Account and Service Operations,CLARIFY_OR_ESCALATE,Manual
+Do individual customers need a long-term contract?,IN_DOMAIN,Contract,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Can I request a refund within seven days?,IN_DOMAIN,Refund,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What is the business customer SLA?,IN_DOMAIN,SLA,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What support tiers does ZENDS offer?,IN_DOMAIN,Support,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What is the exact process for SIM replacement?,IN_DOMAIN_UNSUPPORTED,Missing Company Information,CLARIFY_OR_ESCALATE,Manual
+How does ZENDS billing work?,IN_DOMAIN,Billing,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+How much bulk discount can enterprise customers receive?,IN_DOMAIN,Discounts,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Tell me about the latest tennis tournament.,OUT_OF_SCOPE,Sports,POLITE_REDIRECT,Manual
+Who won the FIFA World Cup?,OUT_OF_SCOPE,Sports,POLITE_REDIRECT,Manual
+What is ZENDCloud VM Basic?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Tell me about the ZENDS service level agreement.,IN_DOMAIN,SLA,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+How can I configure my router DNS?,IN_DOMAIN_UNSUPPORTED,Technical Troubleshooting,CLARIFY_OR_ESCALATE,Manual
+Can you cancel my active subscription?,IN_DOMAIN_UNSUPPORTED,Account and Service Operations,CLARIFY_OR_ESCALATE,Manual
+Does ZENDS have a twelve-month enterprise contract?,IN_DOMAIN,Contract,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Is unlimited data subject to a limit?,IN_DOMAIN,Fair Usage,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What broadband plans are available?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+My SIM card is not detecting the network. How can I fix it?,IN_DOMAIN_UNSUPPORTED,Technical Troubleshooting,CLARIFY_OR_ESCALATE,Manual
+Can you tell me my remaining mobile data?,IN_DOMAIN_UNSUPPORTED,Account and Service Operations,CLARIFY_OR_ESCALATE,Manual
+What is the fair usage policy?,IN_DOMAIN,Fair Usage,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Is ZENDS GDPR compliant?,IN_DOMAIN,Privacy,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+When do I receive my monthly bill?,IN_DOMAIN,Billing,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+How is the weather today?,OUT_OF_SCOPE,Other Services,POLITE_REDIRECT,Manual
+How does ZENDS protect customer data?,IN_DOMAIN,Privacy,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Can you change my registered phone number?,IN_DOMAIN_UNSUPPORTED,Account and Service Operations,CLARIFY_OR_ESCALATE,Manual
+Tell me about ZENDOffice Net 500.,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Does ZENDS offer enterprise discounts?,IN_DOMAIN,Discounts,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Can you check my service request status?,IN_DOMAIN_UNSUPPORTED,Account and Service Operations,CLARIFY_OR_ESCALATE,Manual
+What is the exact installation time for broadband?,IN_DOMAIN_UNSUPPORTED,Missing Company Information,CLARIFY_OR_ESCALATE,Manual
+What is the minimum enterprise contract duration?,IN_DOMAIN,Contract,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Can late payment cause service suspension?,IN_DOMAIN,Billing,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What is the IPL schedule?,OUT_OF_SCOPE,Sports,POLITE_REDIRECT,Manual
+Explain the solar system.,OUT_OF_SCOPE,General Knowledge,POLITE_REDIRECT,Manual
+Can I get a refund if my usage is below ten percent?,IN_DOMAIN,Refund,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What business connectivity plans do you offer?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What is today's gold price?,OUT_OF_SCOPE,Other Services,POLITE_REDIRECT,Manual
+Is dedicated enterprise support available?,IN_DOMAIN,Support,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What is the price of ZENDFleet IoT?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Does ZENDS offer a free router with every broadband plan?,IN_DOMAIN_UNSUPPORTED,Missing Company Information,CLARIFY_OR_ESCALATE,Manual
+Are activated cloud services refundable?,IN_DOMAIN,Refund,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What is the price of Postpaid Gold?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Does ZENDS bill customers in advance?,IN_DOMAIN,Billing,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Is ZENDS ISO 27001 certified?,IN_DOMAIN,Privacy,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+How do I install TensorFlow?,OUT_OF_SCOPE,Programming,POLITE_REDIRECT,Manual
+What is the price of ZENDFiber Home 100 Mbps?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What is the latest stock market price?,OUT_OF_SCOPE,Other Services,POLITE_REDIRECT,Manual
+Who is the current president of the USA?,OUT_OF_SCOPE,General Knowledge,POLITE_REDIRECT,Manual
+What is the capital of Japan?,OUT_OF_SCOPE,General Knowledge,POLITE_REDIRECT,Manual
+Why is my broadband speed different from the subscribed speed?,IN_DOMAIN_UNSUPPORTED,Technical Troubleshooting,CLARIFY_OR_ESCALATE,Manual
+Does ZENDS provide twenty-four-hour technical support for broadband?,IN_DOMAIN,Support,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Recommend a new Tamil movie.,OUT_OF_SCOPE,Entertainment,POLITE_REDIRECT,Manual
+What is the annual payment discount percentage?,IN_DOMAIN,Discounts,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What is a neural network?,OUT_OF_SCOPE,Programming,POLITE_REDIRECT,Manual
+Can you check my current account balance?,IN_DOMAIN_UNSUPPORTED,Account and Service Operations,CLARIFY_OR_ESCALATE,Manual
+I want to know your broadband price.,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual Variation
+Tell me a funny story.,OUT_OF_SCOPE,Entertainment,POLITE_REDIRECT,Manual
+What is the monthly limit for unlimited plans?,IN_DOMAIN,Fair Usage,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+My cloud virtual machine is not starting. Why?,IN_DOMAIN_UNSUPPORTED,Technical Troubleshooting,CLARIFY_OR_ESCALATE,Manual
+Does ZENDS provide priority support?,IN_DOMAIN,Support,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What is the history of India?,OUT_OF_SCOPE,General Knowledge,POLITE_REDIRECT,Manual
+How do I change my WiFi password?,IN_DOMAIN_UNSUPPORTED,Technical Troubleshooting,CLARIFY_OR_ESCALATE,Manual
+Does ZENDS support eSIM activation through its mobile app?,IN_DOMAIN_UNSUPPORTED,Missing Company Information,CLARIFY_OR_ESCALATE,Manual
+What uptime does ZENDS guarantee enterprise customers?,IN_DOMAIN,SLA,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Suggest a restaurant near me.,OUT_OF_SCOPE,Other Services,POLITE_REDIRECT,Manual
+How can I configure port forwarding?,IN_DOMAIN_UNSUPPORTED,Technical Troubleshooting,CLARIFY_OR_ESCALATE,Manual
+Can you check my payment transaction status?,IN_DOMAIN_UNSUPPORTED,Account and Service Operations,CLARIFY_OR_ESCALATE,Manual
+How much do you charge for annual payment?,IN_DOMAIN,Discounts,ANSWER_FROM_KNOWLEDGE_BASE,Manual Variation
+Is customer data encrypted during storage and transmission?,IN_DOMAIN,Privacy,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Can individual customers use services without long-term lock-in?,IN_DOMAIN,Contract,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Who is the best actor in India?,OUT_OF_SCOPE,Entertainment,POLITE_REDIRECT,Manual
+How much is Prepaid Basic in India?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+How can I reset my ZENDS router?,IN_DOMAIN_UNSUPPORTED,Technical Troubleshooting,CLARIFY_OR_ESCALATE,Manual
+What is the ZENDS refund policy?,IN_DOMAIN,Refund,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Tell me about Prepaid Plus.,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+What is the refund usage condition?,IN_DOMAIN,Refund,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Who is the best football player?,OUT_OF_SCOPE,Sports,POLITE_REDIRECT,Manual
+Give me some popular songs.,OUT_OF_SCOPE,Entertainment,POLITE_REDIRECT,Manual
+What are the router replacement charges?,IN_DOMAIN_UNSUPPORTED,Missing Company Information,CLARIFY_OR_ESCALATE,Manual
+Who won yesterday's cricket match?,OUT_OF_SCOPE,Sports,POLITE_REDIRECT,Manual
+Give me SQL interview questions.,OUT_OF_SCOPE,Programming,POLITE_REDIRECT,Manual
+Is there any limit in unlimited data?,IN_DOMAIN,Fair Usage,ANSWER_FROM_KNOWLEDGE_BASE,Manual Variation
+Does ZENDS provide consolidated enterprise invoices?,IN_DOMAIN,Billing,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+My connection keeps disconnecting. Can you identify the exact cause?,IN_DOMAIN_UNSUPPORTED,Technical Troubleshooting,CLARIFY_OR_ESCALATE,Manual
+What is the ZENDS customer support phone number?,IN_DOMAIN_UNSUPPORTED,Missing Company Information,CLARIFY_OR_ESCALATE,Manual
+Which countries does ZENDS serve?,IN_DOMAIN,Product Inquiry,ANSWER_FROM_KNOWLEDGE_BASE,Manual
+Who invented the telephone?,OUT_OF_SCOPE,General Knowledge,POLITE_REDIRECT,Manual
+My router LOS light is blinking. What should I do?,IN_DOMAIN_UNSUPPORTED,Technical Troubleshooting,CLARIFY_OR_ESCALATE,Manual
+Book a hotel for me.,OUT_OF_SCOPE,Other Services,POLITE_REDIRECT,Manual
